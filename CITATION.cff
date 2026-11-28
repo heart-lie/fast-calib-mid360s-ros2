@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "FAST-Calib dual MID-360S ROS2 adaptation"
+type: software
+version: "0.1.0"
+date-released: "2026-11-03"
+license: GPL-2.0-only
+repository-code: "https://github.com/heart-lie/fast-calib-mid360s-ros2"
+abstract: >-
+  ROS2 adaptation for extrinsic calibration between two vertically mounted
+  Livox MID-360S LiDARs using the first-generation FAST-Calib circular-hole target.
+authors:
+  - family-names: Zheng
+    given-names: Chunran
+    affiliation: "FAST-Calib upstream author"
+  - name: "FAST-Calib contributors"
+    affiliation: "Upstream project contributors"
+  - name: "heart-lie"
+    affiliation: "Adaptation maintainer"
+keywords:
+  - LiDAR
+  - MID-360S
+  - ROS2
+  - extrinsic calibration
+  - FAST-Calib
+references:
+  - type: software
+    authors:
+      - name: "FAST-Calib contributors"
+    title: "FAST-Calib"
+    year: 2025
+    version: "1018ecfdf9deda51b91a8a11bd11972a0b159008"
+    url: "https://github.com/hku-mars/FAST-Calib"
+  - type: article
+    authors:
+      - family-names: Zheng
+        given-names: Chunran
+    title: "FAST-Calib: LiDAR-Camera Extrinsic Calibration in One Second"
+    year: 2025
+    url: "https://arxiv.org/pdf/2507.17210"

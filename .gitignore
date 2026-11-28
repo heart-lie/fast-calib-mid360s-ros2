@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.egg-info/
+fast_calib_mid360s/demo_data/
+fast_calib_mid360s/data/
+fast_calib_mid360s/output/
+build/
+install/
+log/

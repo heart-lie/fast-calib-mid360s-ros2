@@ -1,0 +1,59 @@
+{
+  "output_dir": "../output/first_run",
+  "max_accumulated_points": 2000000,
+  "board": {"circle_radius_m": 0.12, "width_m": 0.5, "height_m": 0.4},
+  "sensors": {
+    "lower": {
+      "topic": "/REPLACE_WITH_LOWER_RAW_TOPIC",
+      "frame_id": "mid360s_lower",
+      "expected_input_frame": null,
+      "roi_m": [[1.5, 4.0], [-1.2, 1.2], [-0.6, 1.2]]
+    },
+    "upper": {
+      "topic": "/REPLACE_WITH_UPPER_RAW_TOPIC",
+      "frame_id": "mid360s_upper",
+      "expected_input_frame": null,
+      "roi_m": [[1.5, 4.0], [-1.2, 1.2], [-1.2, 0.8]]
+    }
+  },
+  "detector": {
+    "voxel_size_m": 0.005,
+    "min_plane_points": 300,
+    "plane_iterations": 200,
+    "plane_threshold_m": 0.015,
+    "boundary_radius_m": 0.035,
+    "boundary_min_neighbors": 5,
+    "boundary_gap_deg": 100,
+    "cluster_tolerance_m": 0.045,
+    "min_circle_points": 30,
+    "max_cluster_points": 12000,
+    "circle_iterations": 300,
+    "circle_threshold_m": 0.012,
+    "radius_tolerance_m": 0.02,
+    "min_circle_inlier_ratio": 0.6,
+    "max_circle_rmse_m": 0.008,
+    "min_circle_coverage_deg": 240,
+    "geometry_tolerance_m": 0.02,
+    "random_seed": 42
+  },
+  "calibration": {
+    "initial_translation_m": null,
+    "initial_rpy_deg": [0, 0, 0],
+    "max_rotation_from_prior_deg": 20,
+    "max_translation_from_prior_m": 0.15,
+    "min_train_scenes": 3,
+    "scene_inlier_rmse_m": 0.025,
+    "matching_margin_m": 0.03,
+    "validation_rmse_limit_m": 0.02,
+    "validation_max_error_limit_m": 0.04
+  },
+  "scenes": [
+    {"name": "front", "role": "train", "bag": "../data/front", "start_sec": 2, "duration_sec": 3},
+    {"name": "left_tilt", "role": "train", "bag": "../data/left_tilt", "start_sec": 2, "duration_sec": 3},
+    {"name": "right_tilt", "role": "train", "bag": "../data/right_tilt", "start_sec": 2, "duration_sec": 3},
+    {"name": "high", "role": "train", "bag": "../data/high", "start_sec": 2, "duration_sec": 3},
+    {"name": "low", "role": "train", "bag": "../data/low", "start_sec": 2, "duration_sec": 3},
+    {"name": "validation_near", "role": "validation", "bag": "../data/validation_near", "start_sec": 2, "duration_sec": 3},
+    {"name": "validation_far", "role": "validation", "bag": "../data/validation_far", "start_sec": 2, "duration_sec": 3}
+  ]
+}
